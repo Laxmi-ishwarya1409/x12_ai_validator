@@ -50,30 +50,29 @@ output_llm.txt (Validation Report)
 
 ## 🧭 System Flow Diagram
 
-```mermaid
 flowchart TD
 
-A[v1.txt\nBusiness Rules & Prompt Engineering]
-B[build_index.py\nVector Builder]
-C[(FAISS Vector Store\nx12_rules.index + x12_rules.npy)]
-D[x12_llm_validator.py\nAI Validation Engine]
-E[Gemini LLM\nReasoning Engine]
-F[output_llm.txt\nFinal Report]
+A["v1.txt - Business Rules & Prompt Engineering"]
+B["build_index.py - Vector Builder"]
+C["FAISS Vector Store - x12_rules.index & x12_rules.npy"]
+D["x12_llm_validator.py - AI Validation Engine"]
+E["Gemini LLM - Reasoning Engine"]
+F["output_llm.txt - Final Report"]
 
 A --> B
 B --> C
 C --> D
 
-G[PROD X12 File]
-H[TEST X12 File]
+G["PROD X12 File"]
+H["TEST X12 File"]
 
 G --> D
 H --> D
 
-D -->|Build Smart Prompt\n(Rules + PROD + TEST)| E
+D -->|Build Smart Prompt| E
 E -->|Structured JSON Result| D
 D --> F
-```
+
 
 ---
 
@@ -86,23 +85,6 @@ D --> F
 - Prompt-driven business logic  
 - Fully configurable through natural language rules  
 
----
-
-## 🗂 Project Structure
-
-```
-x12-compare/
-│
-├── v1.txt
-├── build_index.py
-├── x12_llm_validator.py
-├── sample_data/
-│   ├── prod.x12
-│   └── test.x12
-├── x12_rules.index
-├── x12_rules.npy
-└── output_llm.txt
-```
 
 ---
 
