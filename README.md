@@ -46,10 +46,12 @@ Gemini LLM (Reasoning)
 output_llm.txt (Validation Report)
 ```
 
+
 ---
 
 ## 🧭 System Flow Diagram
 
+```mermaid
 flowchart TD
 
 A["v1.txt - Business Rules & Prompt Engineering"]
@@ -72,6 +74,8 @@ H --> D
 D -->|Build Smart Prompt| E
 E -->|Structured JSON Result| D
 D --> F
+```
+
 
 
 ---
