@@ -1,0 +1,14 @@
+ISA segment defines interchange control structure and must match exactly.
+GS segment defines functional group structure and must match exactly.
+ST segment defines transaction set header and must match exactly.
+SE segment defines transaction set trailer and must match exactly.
+GE segment defines functional group trailer and must match exactly.
+IEA segment defines interchange trailer and must match exactly.
+
+BEG segment contains purchase order number and is a business-level field.
+
+PO1 segments represent line items.
+Each PO1 in PROD must exist in TEST.
+Order of PO1 segments does not matter.
+If any PO1 is missing in TEST, classify as BUSINESS_ERROR.
+If quantity or price differs, classify as BUSINESS_DIFFERENCE.

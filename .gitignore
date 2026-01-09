@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual Environment
+venv/
+.env
+
+# FAISS index & AI memory (optional: ignore if too large or private)
+x12_rules.index
+x12_rules.npy
+llm_x12_rules.index
+llm_x12_rules.npy
+
+# Logs & outputs
+output_llm.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+x12_rules.txt
+build_index.py
+sample_data/output.txt
+list_models.py
+x12_compare.py
